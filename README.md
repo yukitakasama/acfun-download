@@ -368,7 +368,7 @@ M7 的演进：先做成 Tauri 原生壳（`v0.7` 前取消），再按需求改
 
 ## 许可证
 
-[MIT](LICENSE) © 2026 yukitakasama
+[Yukitakasama Public License 1.0（YKPL-1.0）](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE) © 2026 yukitakasama。中文正式文本为准；此前版本按 [MIT](LICENSE-MIT) 发布，当前及后续版本按 YKPL 1.0 发布。见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
 
 ### 免责声明
 
